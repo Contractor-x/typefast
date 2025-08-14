@@ -21,7 +21,6 @@ node_modules/
 /build
 
 # Local env
-.env
 .env.*.local
 *.local
 
@@ -30,7 +29,6 @@ node_modules/
 *.lcov
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -60,3 +58,4 @@ Icon?
 .netlify
 firebase-debug.log
 **/.DS_Store
+config.bat
